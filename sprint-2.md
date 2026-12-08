@@ -13,3 +13,4 @@ date
 id nicolas
 getent group proyecto
 ls -ld /srv/proyecto
+```
