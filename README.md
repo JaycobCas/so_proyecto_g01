@@ -2,7 +2,7 @@
 
 Repositorio oficial del **Grupo 01 (Sede Yumbo)** para el proyecto final de Sistemas Operativos (Semestre 2-2026).
 
-* **Sitio web del proyecto (GitHub Pages):** [Ver sitio web aquí](https://TU-USUARIO.github.io/TU-REPOSITORIO/)
+* **Sitio web del proyecto (GitHub Pages):** [Ver sitio web aquí](https://jaycobcas.github.io/so_proyecto_g01/)
 * **Plan de trabajo y ficha técnica:** Ver carpeta [`plan/`](plan/)
 
 ## Integrantes
