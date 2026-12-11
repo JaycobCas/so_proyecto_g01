@@ -75,3 +75,34 @@ Ejecutamos un contenedor interactivo basado en nuestra imagen `g01-ubuntu:1.0` y
 
 ### Captura 4: Ejecución de `docker stop`, `inspect` y `rm` (con prompt y `date`)
 **[PEGAR CAP 4]**
+
+---
+
+## 3. Docker Hub (`g01-consola` - Debian)
+
+### ¿Qué hicimos?
+Etiquetamos nuestra imagen local bajo el formato `usuario/nombre:versión`, la publicamos en un repositorio público de Docker Hub mediante `docker push`, eliminamos la imagen local con `docker rmi` y comprobamos su descarga remota con `docker pull`. Además, redactamos el `README` en Docker Hub especificando el nombre del grupo, la distribución base (`Ubuntu`), las herramientas instaladas (`git`, `curl`, `nano`, `build-essential`) y el comando `docker run` para utilizarla.
+
+- **URL pública de la imagen en Docker Hub:** `https://hub.docker.com/r/[aca pongan su user de docker ]/g01-ubuntu`
+
+### Comandos ejecutados
+```bash
+date
+docker login
+docker tag g01-ubuntu:1.0 [user dockerhub]/g01-ubuntu:1.0
+docker push [user dockerhub]/g01-ubuntu:1.0
+docker rmi [user dockerhub]/g01-ubuntu:1.0
+docker pull [user dockerhub]/g01-ubuntu:1.0
+```
+
+### Captura 5: Subida de la imagen (`docker push`) terminada (con prompt y `date`)
+**[PEGAR CAP 5]**
+
+### Captura 6: Página pública del repositorio en Docker Hub con la URL visible
+**[PEGAR CAP 6]**
+
+### Captura 7: Eliminación local (`docker rmi`) y descarga desde Docker Hub (`docker pull`)
+**[PEGAR CAP 7]**
+
+### Captura 8: `README` de la imagen en Docker Hub con las especificaciones del grupo
+**[PEGAR CAP 8]**
