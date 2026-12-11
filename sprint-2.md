@@ -211,3 +211,16 @@ date
 | Jaycob | Estructuró la página `sprint-2.md`, actualizó `index.md`, integró las evidencias y subió el video del sprint. | 2 |
 | Nicolás | Configuró usuarios, grupo `proyecto`, permisos `/srv/proyecto`, `sudo`, firewall (puerto 8080), llave SSH y actualización en Debian. | 2 |
 | Alejandro | Desarrolló los scripts gráfico y de consola en `scripts/`, realizó las pruebas de procesos (`zombi.py`) e instaló Docker Engine. | 2 |
+
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/viewerjs@1.11.6/dist/viewer.min.css">
+<script src="//cdn.jsdelivr.net/npm/viewerjs@1.11.6/dist/viewer.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    new Viewer(document.body, {
+      toolbar: true,
+      navbar: false,
+      title: false,
+      zoomRatio: 0.25
+    });
+  });
+</script>

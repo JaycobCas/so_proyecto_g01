@@ -212,3 +212,16 @@ date
 | Jaycob | Estructuró `sprint-3.md`, completó los requisitos del sitio web (cuadro comparativo, conclusiones, declaración IA), integró evidencias y subió el video. | 2 |
 | Nicolás | Ajustó la RAM de `g01-consola` a 3 GB, instaló Minikube y desplegó/escaló los pods en Kubernetes (`k8s/deployment.yaml`). | 2 |
 | Alejandro | Escribió el `Dockerfile` basado en Ubuntu (`docker/Dockerfile`), probó el ciclo de vida del contenedor y publicó la imagen en Docker Hub. | 2 |
+
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/viewerjs@1.11.6/dist/viewer.min.css">
+<script src="//cdn.jsdelivr.net/npm/viewerjs@1.11.6/dist/viewer.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    new Viewer(document.body, {
+      toolbar: true,
+      navbar: false,
+      title: false,
+      zoomRatio: 0.25
+    });
+  });
+</script>
