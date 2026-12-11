@@ -106,3 +106,66 @@ docker pull [user dockerhub]/g01-ubuntu:1.0
 
 ### Captura 8: `README` de la imagen en Docker Hub con las especificaciones del grupo
 **[PEGAR CAP 8]**
+
+---
+
+## 4. Kubernetes (`g01-consola` - Debian con 3 GB de RAM)
+
+### ¿Qué hicimos?
+Aumentamos la memoria RAM de `g01-consola` a 3 GB en VirtualBox, instalamos Minikube y lo iniciamos con nuestro usuario normal (sin `sudo` ni `root`) usando el controlador de Docker (`minikube start --driver=docker`). Desplegamos un `Deployment` con 2 réplicas de nuestra imagen pública de Docker Hub incluyendo `command: ["sleep", "infinity"]` para mantener activos los contenedores, verificamos las herramientas y el usuario sin privilegios dentro de un pod, escalamos a 4 réplicas y comprobamos la autorreparación al eliminar un pod.
+
+- **Archivo YAML en el repositorio:** [`k8s/deployment.yaml`](k8s/deployment.yaml)
+
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: g01-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: g01
+  template:
+    metadata:
+      labels:
+        app: g01
+    spec:
+      containers:
+      - name: g01-ubuntu
+        image: [user dockerhub]/g01-ubuntu:1.0
+        command: ["sleep", "infinity"]
+```
+
+### Comandos ejecutados
+```bash
+date
+minikube start --driver=docker
+kubectl get nodes
+kubectl apply -f deployment.yaml
+kubectl get pods -o wide
+kubectl exec -it [PONER PORFA EL NOMBRE DELPOD] -- bash
+# Dentro del pod:
+git --version
+whoami
+exit
+kubectl scale deployment g01-deployment --replicas=4
+kubectl get pods
+kubectl delete pod [PONER PORFA EL NOMBRE DELPOD]
+kubectl get pods
+```
+
+### Captura 9: Nodo activo (`kubectl get nodes` en estado `Ready`)
+**[PEGAR CAP 9]**
+
+### Captura 10: Archivo `deployment.yaml` en el repositorio y `kubectl get pods -o wide` con 2 réplicas
+**[PEGAR CAP 10]**
+
+### Captura 11: Ejecución de `git --version` y `whoami` (`estudiante`) dentro del pod
+**[PEGAR CAP 11]**
+
+### Captura 12: Escalado a 4 réplicas, eliminación de un pod y recreación automática (`kubectl get pods`)
+**[PEGAR CAP 12]**
+
+### ¿Quién recrea el pod borrado?
+El controlador del **`Deployment`** a través de su **`ReplicaSet`** asociado. El `ReplicaSet` monitorea continuamente el estado del clúster para garantizar que siempre existan exactamente 4 réplicas activas; al detectar que un pod fue eliminado y solo quedan 3, crea automáticamente uno nuevo para restaurar el estado deseado.
