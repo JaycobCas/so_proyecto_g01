@@ -35,7 +35,7 @@ sudo chmod 770 /srv/proyecto/archivo.txt
 ls -l /srv/proyecto/archivo.txt
 ```
 ### Captura 2: Pruebas de sudo permitido/negado, chown y chmod
-**[img/sprint-2/cap2_permiso_denegado.png]**
+**![Captura 2](img/sprint-2/cap2_permiso_denegado.png)**
 
 ### ¿Qué significa?
 Demuestra el control de privilegios en Debian mediante el grupo sudo y la restricción de lectura/escritura con chown y chmod.
@@ -54,7 +54,7 @@ curl -I http://192.168.56.10:8080
 ```
 
 ### Captura 3: Estado del firewall y pruebas curl antes y después de abrir el puerto 8080
-**[img/sprint-2/cap3_firewall_curl.png]**
+**![Captura 3](img/sprint-2/cap3_firewall_curl.png)**
 
 ### ¿Qué significa?
 El firewall filtra el tráfico entrante por defecto, rechazando la conexión al puerto 8080 hasta que se habilita explícitamente su regla de acceso.
@@ -75,8 +75,8 @@ ssh nicolas@192.168.56.10
 sudo apt update && sudo apt upgrade -y
 ```
 ### Captura 4: Ingreso por SSH sin contraseña y actualización del sistema terminada
-**[img/sprint-2/cap4.1_ingreso_llave.png]**
-**[img/sprint-2/cap4.2_actualizacion_terminada.png]**
+**![Captura 4.1](img/sprint-2/cap4.1_ingreso_llave.png)**
+**![Captura 4.2](img/sprint-2/cap4.2_actualizacion_terminada.png)**
 
 ### ¿Qué significa?
 La autenticación por llave pública permite conexiones remotas seguras sin digitar contraseña en cada sesión, y el sistema Debian queda actualizado con los últimos parches de seguridad.
@@ -98,7 +98,7 @@ cat ~/.local/share/applications/miscript.desktop
 ```
 
 ### Captura 5: Ejecución del script gráfico desde su lanzador .desktop con ícono
-**[img/sprint-2/cap5_script_grafico.png]**
+**![Captura 5](img/sprint-2/cap5_script_grafico.png)**
 
 ### ¿Qué significa?
 El archivo .desktop con Terminal=true permite integrar scripts de Bash en el menú de aplicaciones de KDE Plasma para ejecutarlos de forma visual y mantener la terminal abierta mostrando su resultado.
@@ -125,7 +125,7 @@ echo $?
 ```
 
 ### Captura 6: Ejecución exitosa ($? = 0) y ejecución fallida ($? != 0) del script de consola
-**[img/sprint-2/cap6_script_consola.png]**
+**![Captura 6](img/sprint-2/cap6_script_consola.png)**
 
 ### ¿Qué significa?
 La verificación mediante códigos de salida ($?) demuestra que el script distingue entre una ejecución exitosa (0) y una falla de validación (1), buena práctica esencial para automatizar tareas en Linux.
@@ -153,7 +153,7 @@ python3 zombi.py
 ```
 
 ### Captura 7: Gestión de procesos, lectura de `/proc` y estados `R`, `S`, `T` y `Z` (`zombi.py`)
-**[img/sprint-2/cap7_proceso_zombie.png]**
+**![Captura 7](img/sprint-2/cap7_proceso_zombie.png)**
 
 ### ¿Qué significa?
 La salida de `ps` muestra el ciclo de vida y los distintos estados de los procesos en el kernel de Linux; en particular, el proceso hijo creado por `zombi.py` aparece en estado `Z` porque finaliza su ejecución (`os._exit(0)`) mientras el proceso padre sigue activo sin recolectar su estado de salida mediante `wait()`.
@@ -178,8 +178,8 @@ df -h /var/lib/docker
 ```
 
 ### Captura 8: `docker version`, `hello-world`, `Docker Root Dir` y espacio en `/var/lib/docker`
-**[img/sprint-2/cap8.1_docker_version.png]**
-**[img/sprint-2/cap8.2_docker_info.png]**
+**![Captura 8.1](img/sprint-2/cap8.1_docker_version.png)**
+**![Captura 8.2](img/sprint-2/cap8.2_docker_info.png)**
 
 ### ¿Qué significa?
 Docker Engine queda activo como servicio del sistema en `g01-consola` y guarda sus imágenes y contenedores en `/var/lib/docker`, aprovechando los 12.9 GB asignados a la partición `/var` en el Sprint 1.
