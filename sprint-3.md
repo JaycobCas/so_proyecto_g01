@@ -169,3 +169,46 @@ kubectl get pods
 
 ### ¿Quién recrea el pod borrado?
 El controlador del **`Deployment`** a través de su **`ReplicaSet`** asociado. El `ReplicaSet` monitorea continuamente el estado del clúster para garantizar que siempre existan exactamente 4 réplicas activas; al detectar que un pod fue eliminado y solo quedan 3, crea automáticamente uno nuevo para restaurar el estado deseado.
+
+---
+
+## 5. Sitio web completo (`GitHub Pages`)
+
+### ¿Qué hicimos?
+Completamos y verificamos la publicación del sitio web oficial del Grupo 01 en GitHub Pages (`lang: es`), accesible públicamente sin iniciar sesión y enlazado con el repositorio de GitHub. El sitio integra la portada con el objetivo y los integrantes, las distribuciones elegidas con su ficha de verificación, las páginas de los Sprints 0, 1, 2 y 3, el cuadro comparativo de las distribuciones, las conclusiones individuales y la declaración de uso de inteligencia artificial[cite: 10].
+
+- **Verificaciones del sitio completo:**
+  - [x] Portada (`index.md`) con objetivo, integrantes y responsabilidades.
+  - [x] Distribuciones elegidas y ficha de verificación (`plan/ficha-version.md`).
+  - [x] Páginas documentadas de los Sprints 0, 1, 2 y 3.
+  - [x] Cuadro comparativo de instaladores y comandos de nuestras distribuciones (mínimo 6 filas).
+  - [x] Conclusiones individuales (Jaycob, Nicolás y Alejandro).
+  - [x] Declaración de uso de inteligencia artificial y enlace al repositorio.
+
+---
+
+## Código del sprint
+
+Guardamos el código de verificación publicado en el campus 48 horas antes del cierre en el home del usuario principal de ambas VMs y lo mostramos con `date` en el video[enlaceeeee].
+
+```bash
+echo "CODIGO-SPRINT-3" > ~/codigo_sprint3.txt
+cat ~/codigo_sprint3.txt
+date
+```
+
+---
+
+## Video del sprint (5 minutos)
+
+> **Enlace al video en YouTube:** **[ENLACE DE YTB AQUÍ]** *(Máximo 5 minutos, pantalla continua, cara y nombre de cada integrante en los primeros 10 segundos)*
+
+---
+
+## Lo que hizo cada integrante en este sprint
+
+| Integrante | Qué hizo | Commits |
+|---|---|---|
+| Jaycob | Estructuró `sprint-3.md`, completó los requisitos del sitio web (cuadro comparativo, conclusiones, declaración IA), integró evidencias y subió el video. | 2 |
+| Nicolás | Ajustó la RAM de `g01-consola` a 3 GB, instaló Minikube y desplegó/escaló los pods en Kubernetes (`k8s/deployment.yaml`). | 2 |
+| Alejandro | Escribió el `Dockerfile` basado en Ubuntu (`docker/Dockerfile`), probó el ciclo de vida del contenedor y publicó la imagen en Docker Hub. | 2 |
