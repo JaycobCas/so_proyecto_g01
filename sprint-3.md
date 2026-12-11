@@ -175,7 +175,7 @@ El controlador del **`Deployment`** a través de su **`ReplicaSet`** asociado. E
 ## 5. Sitio web completo (`GitHub Pages`)
 
 ### ¿Qué hicimos?
-Completamos y verificamos la publicación del sitio web oficial del Grupo 01 en GitHub Pages (`lang: es`), accesible públicamente sin iniciar sesión y enlazado con el repositorio de GitHub. El sitio integra la portada con el objetivo y los integrantes, las distribuciones elegidas con su ficha de verificación, las páginas de los Sprints 0, 1, 2 y 3, el cuadro comparativo de las distribuciones, las conclusiones individuales y la declaración de uso de inteligencia artificial[cite: 10].
+Completamos y verificamos la publicación del sitio web oficial del Grupo 01 en GitHub Pages (`lang: es`), accesible públicamente sin iniciar sesión y enlazado con el repositorio de GitHub. El sitio integra la portada con el objetivo y los integrantes, las distribuciones elegidas con su ficha de verificación, las páginas de los Sprints 0, 1, 2 y 3, el cuadro comparativo de las distribuciones, las conclusiones individuales y la declaración de uso de inteligencia artificial.
 
 - **Verificaciones del sitio completo:**
   - [x] Portada (`index.md`) con objetivo, integrantes y responsabilidades.
