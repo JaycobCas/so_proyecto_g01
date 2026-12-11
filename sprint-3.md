@@ -52,3 +52,26 @@ docker images
 
 ### Captura 2: Construcción de la imagen (`docker build`) y listado con `docker images` (con prompt y `date`)
 **[PEGAR CAP 2]**
+
+---
+
+## 2. Contenedor (`g01-consola` - Debian)
+
+### ¿Qué hicimos?
+Ejecutamos un contenedor interactivo basado en nuestra imagen `g01-ubuntu:1.0` y demostramos su gestión completa utilizando los siete comandos exigidos (`run`, `ps`, `exec`, `logs`, `stop`, `rm` e `inspect`), verificando su ejecución y configuración interna.
+
+| Comando | Qué hace |
+|---|---|
+| `docker run -dit --name g01-cont g01-ubuntu:1.0` | Crea e inicia el contenedor en segundo plano con terminal interactiva. |
+| `docker ps -a` | Lista todos los contenedores del sistema, tanto activos como detenidos. |
+| `docker exec -it g01-cont bash` | Abre una sesión de terminal interactiva dentro del contenedor en ejecución. |
+| `docker logs g01-cont` | Muestra los registros de salida estándar generados por el contenedor. |
+| `docker stop g01-cont` | Detiene de forma controlada el contenedor en ejecución. |
+| `docker inspect g01-cont` | Muestra en formato JSON la configuración detallada del contenedor (red, usuario, rutas). |
+| `docker rm g01-cont` | Elimina el contenedor una vez detenido. |
+
+### Captura 3: Ejecución de `docker run`, `ps -a`, `exec` y `logs` (con prompt y `date`)
+**[PEGAR CAP 3]**
+
+### Captura 4: Ejecución de `docker stop`, `inspect` y `rm` (con prompt y `date`)
+**[PEGAR CAP 4]**
