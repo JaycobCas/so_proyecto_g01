@@ -200,7 +200,7 @@ date
 
 ## Video del sprint (4 minutos)
 
-> **Enlace al video en YouTube:** **[PEGAR ENLACE DE YOUTUBE]**
+> **Enlace al video en YouTube: (https://youtu.be/HXocOWyQ8Vo)** 
 
 ---
 
