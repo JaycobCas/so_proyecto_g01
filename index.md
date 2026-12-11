@@ -41,3 +41,23 @@ Implementar y administrar dos máquinas virtuales Linux en VirtualBox (`g01-graf
 | **Firewall por defecto** | UFW (`sudo ufw enable`, `sudo ufw allow 22`) | `nftables` / `iptables` (o UFW instalable mediante `apt`) |
 | **Grupo de administradores** | `sudo` | `sudo` |
 | **Iniciar y detener servicios** | `sudo systemctl start <servicio>` / `sudo systemctl stop <servicio>` | `sudo systemctl start <servicio>` / `sudo systemctl stop <servicio>` |
+
+---
+
+## Conclusiones
+
+* **Jaycob:** En el proyecto aprendí a usar diferentes herramientas que me llevaron a cummplir a cavalidad con los objetivos que en la actividad se plantearon, aprendí a manejar de manera adecuada por ejmplo GitHub y otras herramientas esenciales. Además pues aprendí a ser tolerante con los tiempos de trabajo de mis compañeros, que no siempre se trabaja al mismno ritmo, una dificuktad la tuve al inicio cuando creía que iba a ser muy complicado el realizar el trabajo y si resultó tener su nivel de complejidad pero logré realizar todo de manera correcta, suamado a esto también due una dificultad el ponerme de acuerdo con mis compañeros para grabar los videos, si volviese a empezar sería coordinar mejor el proceso de entrega y/o distribución de lo que le corresponde a cada uno de nosotros.
+* **Nicolás:**  pon lo que aprendiste sobre virtualización, redes y administración en Linux, y pues una dificultad con la solución y qué harías distinto.
+* **Alejandro:** pones qué aprendiste sobre ls automatización en Bash, Docker y Kubernetes, y una dificultad con la solución pues q le aplicaste y qué harías distinto.
+
+---
+
+## Declaración de uso de inteligencia artificial
+
+Para el desarrollo de este proyecto utilizamos inteligencia artificial (Gemini) como herramienta de apoyo para comprender conceptos de sistemas operativos, aclarar dudas sobre comandos de Linux, Docker y Kubernetes, y estructurar las plantillas Markdown del sitio web en GitHub Pages. Todas las instalaciones, configuraciones en máquinas virtuales, scripts, pruebas, capturas de pantalla y videos fueron ejecutados y verificados directamente por los integrantes del Grupo 01.
+
+---
+
+## Enlace al repositorio
+
+* **Repositorio oficial en GitHub:** [Ver código y archivos del Grupo 01](https://github.com/JaycobCas/so_proyecto_g01.git)
