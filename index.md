@@ -28,3 +28,16 @@ Implementar y administrar dos máquinas virtuales Linux en VirtualBox (`g01-graf
 * 💻 **[Sprint 2 · Servicios](sprint-2.md)**
 * 🌠 **[Sprint 3 · Cierre](sprint-3.md)**
 * 🔗 [Repositorio oficial en GitHub](https://github.com/JaycobCas/so_proyecto_g01.git)
+
+---
+
+## Cuadro comparativo de distribuciones (Kubuntu vs. Debian)
+
+| Característica | Kubuntu (`g01-grafica`) | Debian (`g01-consola`) |
+|---|---|---|
+| **Instalador del sistema** | Calamares (interfaz gráfica asistida) | Debian Installer (modo texto / ncurses en consola) |
+| **Herramienta de particionado** | Particionado manual integrado en Calamares (gestor visual) | Partman (particionado manual en modo texto durante la instalación) |
+| **Instalar y actualizar paquetes** | `sudo apt update && sudo apt upgrade` / `sudo apt install <paquete>` | `sudo apt update && sudo apt upgrade` / `sudo apt install <paquete>` |
+| **Firewall por defecto** | UFW (`sudo ufw enable`, `sudo ufw allow 22`) | `nftables` / `iptables` (o UFW instalable mediante `apt`) |
+| **Grupo de administradores** | `sudo` | `sudo` |
+| **Iniciar y detener servicios** | `sudo systemctl start <servicio>` / `sudo systemctl stop <servicio>` | `sudo systemctl start <servicio>` / `sudo systemctl stop <servicio>` |
