@@ -15,7 +15,7 @@ getent group proyecto
 ls -ld /srv/proyecto
 ```
 ### Captura 1: Verificación de usuarios, grupo `proyecto` y permisos en `/srv/proyecto`
-**[img/sprint-2/cap1_usuarios_grupo.png]**
+**![captura 1](img/sprint-2/cap1_usuarios_grupo.png)**
 
 ### ¿Qué significa?
 Muestra que los usuarios pertenecen al grupo `proyecto` y que la carpeta `/srv/proyecto` tiene permisos `drwxrws---` (acceso total para el dueño y el grupo, denegado para los demás).
