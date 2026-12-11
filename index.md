@@ -26,4 +26,5 @@ Implementar y administrar dos máquinas virtuales Linux en VirtualBox (`g01-graf
 * 🔍 [Ficha de verificación de versiones](plan/ficha-de-version.md)
 * 🚀 **[Sprint 1 · Montaje de VMs, Red, SSH e Instantáneas](sprint-1.md)**
 * 💻 **[Sprint 2 · Servicios](sprint-2.md)**
+* 🌠 **[Sprint 3 · Cierre](sprint-3.md)**
 * 🔗 [Repositorio oficial en GitHub](https://github.com/JaycobCas/so_proyecto_g01.git)
