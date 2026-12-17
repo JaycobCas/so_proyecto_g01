@@ -48,10 +48,10 @@ docker images
 ```
 
 ### Captura 1: Archivo `Dockerfile` alojado en el repositorio
-**[PEGAR CAP 1]**
+**![captura 1](img/sprint-3/cap1_dockerfile.png)**
 
 ### Captura 2: Construcción de la imagen (`docker build`) y listado con `docker images` (con prompt y `date`)
-**[PEGAR CAP 2]**
+**![captura 2](img/sprint-3/cap2_instalacion_docker.png)**
 
 ---
 
@@ -71,10 +71,10 @@ Ejecutamos un contenedor interactivo basado en nuestra imagen `g01-ubuntu:1.0` y
 | `docker rm g01-cont` | Elimina el contenedor una vez detenido. |
 
 ### Captura 3: Ejecución de `docker run`, `ps -a`, `exec` y `logs` (con prompt y `date`)
-**[PEGAR CAP 3]**
+**![captura 3](img/sprint-3/cap3_docker_run.png)**
 
 ### Captura 4: Ejecución de `docker stop`, `inspect` y `rm` (con prompt y `date`)
-**[PEGAR CAP 4]**
+**![captura 4](img/sprint-3/cap4_docker_inspect.png)**
 
 ---
 
@@ -96,13 +96,13 @@ docker pull [user dockerhub]/g01-ubuntu:1.0
 ```
 
 ### Captura 5: Subida de la imagen (`docker push`) terminada (con prompt y `date`)
-**[PEGAR CAP 5]**
+**![captura 5](img/sprint-3/cap5_docker_push.png)**
 
 ### Captura 6: Página pública del repositorio en Docker Hub con la URL visible
-**[PEGAR CAP 6]**
+**![captura 6](img/sprint-3/cap6_dockerhub.png)**
 
 ### Captura 7: Eliminación local (`docker rmi`) y descarga desde Docker Hub (`docker pull`)
-**[PEGAR CAP 7]**
+**![captura 7](img/sprint-3/cap7_docker_pull.png)**
 
 ### Captura 8: `README` de la imagen en Docker Hub con las especificaciones del grupo
 **[PEGAR CAP 8]**
@@ -156,16 +156,16 @@ kubectl get pods
 ```
 
 ### Captura 9: Nodo activo (`kubectl get nodes` en estado `Ready`)
-**[PEGAR CAP 9]**
+**![captura 9](img/sprint-3/cap9_get_nodes.png)**
 
 ### Captura 10: Archivo `deployment.yaml` en el repositorio y `kubectl get pods -o wide` con 2 réplicas
-**[PEGAR CAP 10]**
+**![captura 10](img/sprint-3/cap10_get_pods.png)**
 
 ### Captura 11: Ejecución de `git --version` y `whoami` (`estudiante`) dentro del pod
-**[PEGAR CAP 11]**
+**![captura 11](img/sprint-3/cap11_git_version.png)**
 
 ### Captura 12: Escalado a 4 réplicas, eliminación de un pod y recreación automática (`kubectl get pods`)
-**[PEGAR CAP 12]**
+**![captura 12](img/sprint-3/cap12_escalado_pods.png)**
 
 ### ¿Quién recrea el pod borrado?
 El controlador del **`Deployment`** a través de su **`ReplicaSet`** asociado. El `ReplicaSet` monitorea continuamente el estado del clúster para garantizar que siempre existan exactamente 4 réplicas activas; al detectar que un pod fue eliminado y solo quedan 3, crea automáticamente uno nuevo para restaurar el estado deseado.
