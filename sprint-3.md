@@ -83,16 +83,16 @@ Ejecutamos un contenedor interactivo basado en nuestra imagen `g01-ubuntu:1.0` y
 ### ¿Qué hicimos?
 Etiquetamos nuestra imagen local bajo el formato `usuario/nombre:versión`, la publicamos en un repositorio público de Docker Hub mediante `docker push`, eliminamos la imagen local con `docker rmi` y comprobamos su descarga remota con `docker pull`. Además, redactamos el `README` en Docker Hub especificando el nombre del grupo, la distribución base (`Ubuntu`), las herramientas instaladas (`git`, `curl`, `nano`, `build-essential`) y el comando `docker run` para utilizarla.
 
-- **URL pública de la imagen en Docker Hub:** `https://hub.docker.com/r/[aca pongan su user de docker ]/g01-ubuntu`
+- **URL pública de la imagen en Docker Hub:** `https://hub.docker.com/r/alejandroaguirreminotta/g01-ubuntu`
 
 ### Comandos ejecutados
 ```bash
 date
 docker login
-docker tag g01-ubuntu:1.0 [user dockerhub]/g01-ubuntu:1.0
-docker push [user dockerhub]/g01-ubuntu:1.0
-docker rmi [user dockerhub]/g01-ubuntu:1.0
-docker pull [user dockerhub]/g01-ubuntu:1.0
+docker tag g01-ubuntu:1.0 [alejandroaguirreminotta]/g01-ubuntu:1.0
+docker push [alejandroaguirreminotta]/g01-ubuntu:1.0
+docker rmi [alejandroaguirreminotta]/g01-ubuntu:1.0
+docker pull [alejandroaguirreminotta]/g01-ubuntu:1.0
 ```
 
 ### Captura 5: Subida de la imagen (`docker push`) terminada (con prompt y `date`)
