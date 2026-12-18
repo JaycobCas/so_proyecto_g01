@@ -144,14 +144,14 @@ minikube start --driver=docker
 kubectl get nodes
 kubectl apply -f deployment.yaml
 kubectl get pods -o wide
-kubectl exec -it [PONER PORFA EL NOMBRE DELPOD] -- bash
+kubectl exec -it g01-deployment-68d78c6b45-4s9mt -- bash
 # Dentro del pod:
 git --version
 whoami
 exit
 kubectl scale deployment g01-deployment --replicas=4
 kubectl get pods
-kubectl delete pod [PONER PORFA EL NOMBRE DELPOD]
+kubectl delete pod g01-deployment-68d78c6b45-89sbt
 kubectl get pods
 ```
 
