@@ -201,7 +201,7 @@ date
 
 ## Video del sprint (5 minutos)
 
-> **Enlace al video en YouTube:** **[ENLACE DE YTB AQUÍ]** *(Máximo 5 minutos, pantalla continua, cara y nombre de cada integrante en los primeros 10 segundos)*
+> **Enlace al video en YouTube:** **[https://youtu.be/mbrBeJhZQpo]** *(Máximo 5 minutos, pantalla continua, cara y nombre de cada integrante en los primeros 10 segundos)*
 
 ---
 
