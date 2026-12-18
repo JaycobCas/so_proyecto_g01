@@ -105,7 +105,7 @@ docker pull [user dockerhub]/g01-ubuntu:1.0
 **![captura 7](img/sprint-3/cap7_docker_pull.png)**
 
 ### Captura 8: `README` de la imagen en Docker Hub con las especificaciones del grupo
-**[PEGAR CAP 8]**
+**![captura 8](img/sprint-3/cap8_readme_docker.png)**
 
 ---
 
